@@ -1,0 +1,7 @@
+# Ignorar variáveis de ambiente (Segurança)
+.env
+
+# Ignorar ambiente virtual e caches do Python
+venv/
+__pycache__/
+*.pyc
